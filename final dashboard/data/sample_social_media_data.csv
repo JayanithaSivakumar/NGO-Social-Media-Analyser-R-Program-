@@ -1,0 +1,31 @@
+id,platform,content,timestamp,likes,shares,comments,followers,sentiment,sentiment_score
+1,Facebook,Our volunteers helped 500 families this week! Amazing community support. #CommunitySupport #Volunteer,2024-01-01 10:30:00,245,89,34,15000,positive,0.8
+2,Twitter,Thank you to all our donors for making our clean water project possible! 💧 #CleanWater #ThankYou,2024-01-01 14:15:00,178,156,23,8500,positive,0.7
+3,Instagram,Beautiful moments from our education program. Children learning and growing together! 📚 #Education #Children,2024-01-01 18:45:00,567,89,78,22000,positive,0.9
+4,Facebook,Monthly update: We've reached 1200+ families with our food assistance program this month.,2024-01-02 09:00:00,134,45,12,15000,neutral,0.1
+5,Twitter,New partnership with local healthcare center to provide free medical checkups #Healthcare #Partnership,2024-01-02 11:30:00,98,67,15,8500,neutral,0.0
+6,Instagram,Urgent: We need volunteers for our disaster relief efforts. Please share to help us reach more people.,2024-01-02 16:20:00,234,123,45,22000,negative,-0.3
+7,LinkedIn,Join our team! We're hiring program coordinators for community development initiatives.,2024-01-03 08:45:00,45,12,8,5500,neutral,0.2
+8,Facebook,Heartwarming story: Meet Sarah who graduated from our vocational training program! #Success #Training,2024-01-03 12:00:00,456,234,89,15000,positive,0.8
+9,Twitter,Critical shortage of medical supplies for our rural clinics. Any donations would be greatly appreciated.,2024-01-03 15:30:00,89,156,34,8500,negative,-0.5
+10,Instagram,Celebrating 5 years of impact in our community! Thank you for being part of this journey 🎉,2024-01-04 10:15:00,789,234,156,22000,positive,0.9
+11,Facebook,Workshop on sustainable farming techniques helped 200 farmers increase their crop yield by 40%,2024-01-04 13:45:00,167,78,23,15000,positive,0.6
+12,Twitter,Weather update: Heavy rains affecting our field operations. Safety of our team is our priority.,2024-01-04 17:20:00,56,34,12,8500,neutral,-0.1
+13,LinkedIn,Research report: Our education programs show 85% improvement in student performance metrics,2024-01-05 09:30:00,67,23,15,5500,positive,0.5
+14,Instagram,Before and after: See the transformation of villages through our clean water initiative! 💧✨,2024-01-05 14:00:00,678,345,123,22000,positive,0.8
+15,Facebook,Emergency appeal: Floods have displaced 300 families. We're providing emergency shelter and food.,2024-01-05 19:45:00,345,289,167,15000,negative,-0.4
+16,Twitter,Proud moment: Our youth leadership program graduates 50 young changemakers! #YouthLeadership,2024-01-06 11:00:00,234,178,45,8500,positive,0.7
+17,Instagram,Community garden project blooming! Fresh vegetables for local families 🌱 #CommunityGarden,2024-01-06 16:30:00,456,123,67,22000,positive,0.6
+18,Facebook,Technology training program helping elderly learn digital skills for better connectivity,2024-01-07 08:15:00,198,89,34,15000,positive,0.5
+19,Twitter,Challenging times ahead but our commitment to the community remains unwavering. Together we rise!,2024-01-07 12:45:00,145,234,56,8500,positive,0.4
+20,LinkedIn,Impact report 2024: 10000+ lives touched through our integrated development programs,2024-01-07 15:20:00,89,45,23,5500,positive,0.7
+21,Facebook,Free health checkup camp this weekend! Healthcare should be accessible to everyone. #FreeHealthcare,2024-01-08 09:30:00,267,134,45,15000,positive,0.6
+22,Instagram,Women empowerment workshop: 100 women learned new skills for economic independence 💪,2024-01-08 13:15:00,678,234,89,22000,positive,0.8
+23,Twitter,Solar panel installation completed in remote village. Clean energy for sustainable development! ☀️,2024-01-08 17:00:00,189,167,34,8500,positive,0.7
+24,Facebook,Concerned about recent policy changes affecting NGO operations. We'll continue our mission despite challenges.,2024-01-09 10:45:00,123,78,56,15000,negative,-0.2
+25,LinkedIn,Seeking partnerships with corporations for our environmental conservation projects,2024-01-09 14:30:00,56,34,12,5500,neutral,0.0
+26,Instagram,Art therapy session with children from conflict zones. Healing through creativity 🎨,2024-01-09 18:15:00,445,189,78,22000,positive,0.6
+27,Twitter,Fundraising goal achieved! Thank you everyone for your generous support for our education fund 🙏,2024-01-10 11:20:00,234,345,67,8500,positive,0.9
+28,Facebook,Microfinance program helping women entrepreneurs start small businesses. Economic empowerment in action!,2024-01-10 15:45:00,334,167,45,15000,positive,0.7
+29,Instagram,Planting 1000 trees this Earth Day! Join us in making our planet greener 🌳 #EarthDay #Environment,2024-01-11 08:00:00,567,234,123,22000,positive,0.8
+30,Twitter,Transparency report: How your donations were used in Q4 2023. Full accountability to our supporters.,2024-01-11 12:30:00,145,89,23,8500,neutral,0.1

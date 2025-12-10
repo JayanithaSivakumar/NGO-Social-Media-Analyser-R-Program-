@@ -1,0 +1,39 @@
+# Required R packages for NGO Social Media Analytics Dashboard
+# Install these packages by running: install.packages(c("package1", "package2", ...))
+
+# Core Shiny packages
+shiny
+shinydashboard
+shinydashboardPlus
+shinyWidgets
+shinycssloaders
+
+# Data manipulation and visualization
+DT
+plotly
+ggplot2
+dplyr
+tidyr
+lubridate
+scales
+viridis
+RColorBrewer
+
+# Text processing and word clouds
+tm
+SnowballC
+wordcloud
+wordcloud2
+
+# JSON and data processing
+jsonlite
+httr
+stringr
+
+# Theming
+fresh
+
+# Optional: For advanced analytics
+cluster
+factoextra
+corrplot

@@ -1,0 +1,56 @@
+#!/usr/bin/env Rscript
+
+# NGO Social Media Analytics Dashboard - R Shiny Launcher
+# This script starts the R Shiny application
+
+cat("=== NGO Social Media Analytics Dashboard ===\n")
+cat("Starting R Shiny application...\n\n")
+
+# Set working directory to parent folder (where app.R is located)
+if(!interactive()) {
+  script_dir <- dirname(normalizePath(commandArgs(trailingOnly = FALSE)[4]))
+  parent_dir <- dirname(script_dir)
+  setwd(parent_dir)
+} else {
+  setwd("..")
+}
+
+# Check if required packages are installed
+required_packages <- c("shiny", "shinydashboard", "DT", "plotly", "ggplot2", "dplyr")
+missing_packages <- required_packages[!sapply(required_packages, requireNamespace, quietly = TRUE)]
+
+if(length(missing_packages) > 0) {
+  cat("Missing required packages:", paste(missing_packages, collapse = ", "), "\n")
+  cat("Please run: source('R/install_packages.R')\n")
+  quit(status = 1)
+}
+
+# Load required libraries
+suppressPackageStartupMessages({
+  library(shiny)
+})
+
+# Check if sample data exists
+if(!file.exists("data/sample_social_media_data.csv")) {
+  cat("Warning: Sample data file not found. The app will use generated mock data.\n")
+}
+
+# Run the Shiny app
+cat("Dashboard will be available at: http://localhost:3838\n")
+cat("Press Ctrl+C to stop the application.\n\n")
+
+# Configure Shiny options
+options(shiny.port = 3838)
+options(shiny.host = "0.0.0.0")
+options(shiny.launch.browser = TRUE)
+
+# Run the app
+tryCatch({
+  shiny::runApp("app.R", port = 3838, host = "0.0.0.0", launch.browser = TRUE)
+}, error = function(e) {
+  cat("Error starting the application:\n", e$message, "\n")
+  cat("\nTroubleshooting tips:\n")
+  cat("1. Make sure all packages are installed: source('R/install_packages.R')\n")
+  cat("2. Check that port 3838 is not in use by another application\n")
+  cat("3. Verify the app.R file exists and is valid\n")
+})
