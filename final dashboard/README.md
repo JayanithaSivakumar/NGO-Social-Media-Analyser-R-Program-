@@ -1,139 +1,117 @@
-🌍 NGO Social Media Analyzer – R Shiny Dashboard
+# 🌍 NGO Social Media Analyzer – R Shiny Dashboard
 
-A simple R Shiny dashboard project that helps NGOs analyze social media data.
-This project shows engagement, sentiment, and platform performance using interactive charts.
+  A beginner-friendly **R Shiny dashboard project** designed to help **Non-Governmental Organizations (NGOs)** analyze their social media performance.  
+The dashboard provides insights into **engagement**, **sentiment**, and **platform-wise performance** using interactive visualizations.
 
-Course Project / Mini Project – Data Analytics / R Programming
+> **Academic Mini Project**  
+> Domain: Data Analytics | R Programming | Social Media Analysis
 
-🎯 Objective of the Project
+---
 
-The main goal of this project is to:
+## 🎯 Project Objective
 
-Analyze NGO social media posts
+The main objectives of this project are:
+- To analyze social media posts of NGOs  
+- To identify **public sentiment** (Positive, Neutral, Negative)  
+- To measure **engagement metrics** such as likes, shares, and comments  
+- To compare performance across multiple platforms  
+- To present insights using a **simple and interactive dashboard**
 
-Understand public sentiment (positive, neutral, negative)
+---
 
-Compare performance across Facebook, Twitter, Instagram, LinkedIn
+## 🚀 How to Run the Project
 
-Present results in a simple visual dashboard
+### Step 1: Install Software
+- Install **R (version 4.0 or above)**
+- Install **RStudio** (recommended)
 
-🚀 How to Run the Project
-Step 1: Open R or RStudio
-
-Make sure R (4.0+) is installed.
-
-Step 2: Install Required Packages
+### Step 2: Install Required Packages
+Open R or RStudio and run:
+```r
 source("install_packages.R")
-
-Step 3: Start the Dashboard
+```
+### Step 3: Start the Shiny Dashboard
+```r
 source("start_dashboard_shiny.R")
-
-Step 4: Open Browser
+```
+### Step 4: Open in Web Browser
+```r
 http://localhost:3838
+```
 
-✨ Features
-📊 Dashboard Overview
+---
 
-Total posts, likes, shares, comments
+# ✨ Features
+### 📊 Dashboard Overview
+- Total number of posts
+- Total likes, shares, and comments
+- Interactive charts and graphs
+- Platform-wise comparison
 
-Interactive graphs
+### 😊 Sentiment Analysis
+- Text-based sentiment analysis
+- Classification into Positive, Neutral, and Negative
+- Word cloud visualization for key terms
 
-Platform comparison
+### 📈 Engagement Metrics
 
-😊 Sentiment Analysis
+- Engagement rate calculation
+- Identification of best performing posts
+- Platform performance comparison
+---
 
-Text sentiment detection
+# 🛠️ Technologies Used
+### Programming & Framework
+- R
+- Shiny
+- Shinydashboard
 
-Positive / Negative / Neutral classification
+### Data Analysis & Visualization
+- ggplot2
+- plotly
+- dplyr
+- DT
+- wordcloud2
 
-Word cloud visualization
+### Text Processing
+- tm
+- stringr
+---
 
-📈 Engagement Metrics
-
-Engagement rate calculation
-
-Best performing posts
-
-Platform-wise charts
-
-📂 Data Upload
-
-Upload CSV files
-
-Real-time data processing
-
-Instant dashboard update
-
-🛠️ Tools & Technologies Used
-Programming & Framework
-
-R
-
-Shiny
-
-Shinydashboard
-
-Visualization & Analysis
-
-ggplot2
-
-plotly
-
-dplyr
-
-DT
-
-wordcloud2
-
-Text Processing
-
-tm
-
-stringr
-
-📁 Project Structure
+# 📁 Project Structure
+```r
 NGO-Social-Media-Analyser-R-Program/
 │
 ├── app.R                     # Main Shiny application
-├── start_dashboard_shiny.R    # Run dashboard
+├── start_dashboard_shiny.R    # Dashboard startup script
 ├── start_dashboard_shiny.bat  # Windows launcher
-├── install_packages.R        # Package installer
-├── backend/r/analytics.R     # Analysis logic
-└── data/sample_social_media_data.csv
+├── install_packages.R        # Required package installer
+├── backend/
+│   └── r/
+│       └── analytics.R       # Analytics and logic
+└── data/
+    └── sample_social_media_data.csv
+```
+---
 
-📊 Sample Data Format
-platform,content,likes,shares,comments,sentiment
-Facebook,Great community support!,245,89,34,positive
-Twitter,Thank you donors!,178,156,23,positive
+# 📚 Learning Outcomes
+By completing this project, we learned:
+- R Shiny application development
+- Data cleaning and manipulation using dplyr
+- Interactive data visualization using ggplot2 and plotly
+- Basics of text and sentiment analysis
+- Building real-world dashboards
+---
 
-📚 Learning Outcomes
+# 🎓 Academic Relevance
+- Suitable for college mini projects and final year projects
+- Demonstrates practical use of data analytics
+- NGO-based real-world application
+- Easy to understand and extend
+---
 
-Through this project, we learned:
+# ❤️ Conclusion
+  
+  This project demonstrates how R Shiny can be used to build a simple, interactive, and effective social media analytics dashboard for NGOs.
+It helps organizations understand their online impact and improve engagement through data-driven insights.
 
-Basics of R Shiny application development
-
-Data analysis using dplyr
-
-Data visualization using ggplot2 & plotly
-
-Text and sentiment analysis
-
-Dashboard design for real-world problems
-
-🎓 Academic Use
-
-Suitable for college mini project / final project
-
-Demonstrates data analytics + visualization
-
-NGO-based real-world application
-
-📄 License
-
-This project is released under the MIT License.
-
-❤️ Conclusion
-
-This project shows how R Shiny can be used to build a simple, interactive analytics dashboard for NGOs to understand their social media impact.
-
-Data + Visualization = Better Decisions
